@@ -31,3 +31,8 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Frontend ###
+frontend/credit-card-management-FrontEnd/node_modules/
+frontend/credit-card-management-FrontEnd/build/
+frontend/credit-card-management-FrontEnd/.env*
